@@ -1,0 +1,4 @@
+grid
+snake
+*.o
+.DS_Store
